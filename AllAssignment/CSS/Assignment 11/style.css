@@ -1,0 +1,277 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+        background-color: #f4f5fa;
+}
+body::selection{
+    background-color: #a78bfa;
+    color: #f4f5fa;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #17152c;
+  padding: 30px 50px;
+
+}
+.logo{
+    color: #a78bfa;
+    font-size: 30px;
+    font-weight: bold;
+}
+.logo::before{
+    content: "CSS";
+    color: white;
+}
+.navlinks{
+    display: flex;
+    list-style: none;
+gap: 20px;
+}
+
+.navlinks a{
+    text-decoration: none;
+    color: white;
+    position: relative;
+}
+
+.navlinks a::after{
+content:"";
+width: 0;
+height: 2px;
+border-radius:20px;
+background: #a78bfa;
+position:absolute;
+left: 0;
+top: 20px;
+}
+.navlinks a:hover::after{
+width: 100%;
+}
+.main{
+        background: linear-gradient(120deg, #29204d, #6941c6);
+        color: white;
+        padding: 80px;
+        text-align: center;
+}
+.main h1{
+font-size: 60px;
+}
+.main h1::after{
+    content: " CSS";
+    color:#a78bfa;
+}
+.main p{
+    line-height: 30px;
+}
+.main button{
+    background-color:#a78bfa;
+    color: #17152c;
+    font-size: 18px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    box-shadow:5px 8px 30px black;
+}
+.main button:hover{
+background: white;
+transform: translateY(-7px);
+}
+.hero{
+    padding: 80px;
+    text-align: center;
+ 
+}
+.hero h2{
+font-size: 40px;
+margin-top: 100px;
+}
+.hero h2::before{
+content:"✦ ";
+color: #6941c6;
+}
+.hero p{
+    margin-top: 20px;
+    color: gray;
+}
+.hero .boxes{
+display: flex;
+justify-content: space-evenly;
+margin-top: 50px;
+}
+.box{
+background-color: white;
+padding: 30px;
+border-radius: 20px;
+box-shadow: 0px 20px 50px rgb(183, 182, 182);
+position: relative;
+overflow: hidden;
+margin-bottom:100px;
+}
+.box::before{
+ content:"";
+width:0;
+height: 2px;
+border-radius:20px;
+background: #a78bfa;
+position:absolute;
+left: 0;
+top:0;
+}
+.box:hover::before{
+    width:100%;
+    
+}
+.box h4{
+    margin-top: 20px;
+    font-size: 20px;
+}
+.box p{
+line-height: 30px;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+gap: 30px;
+}
+.btn{
+    padding: 20px;
+    border-radius: 10px;
+    width:10%;
+}
+.btn:first-child{
+    background:#ad91ff54;
+  
+}
+.btn:last-child{
+    background:#ff6ec39c;
+  
+}
+.btn:nth-child(2){
+    background:white;
+
+}
+.btn:nth-child(3){
+    background:rgba(121, 205, 138, 0.293);
+
+}
+.btn:hover{
+    border:2px solid #6941c6;
+    transform: translateY(-4px);
+}
+.hovers{
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-evenly;
+}
+.hover{
+    display: flex;
+    padding: 30px 80px;
+    text-align: center;
+    align-items: center;
+    height: 100px; 
+    border: none;
+    background: linear-gradient(#6941c6,#29204d);
+    border-radius: 30px;
+    position: relative;
+}
+.hover::after{
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    content: "Explore More";
+    padding: 30px 80px;
+    align-items: center;
+    height: 100px;
+    position: absolute;
+    left: 0;
+    color: #f4f5fa;
+    font-size: 25px;
+    opacity: 0;
+    background-color: #17152cd1;
+}
+.hover:hover::after{
+    opacity: 1;
+}
+.hover h4{
+    color: white;
+    font-size: 25px;
+}
+.hoverhere{
+    background-color: #17152c;
+    color: white;
+    padding: 20px;
+    
+    border: none;
+    border-radius: 20px;
+    margin: 100px;
+}
+.message{
+    position: relative;
+}
+.hoverhere::after{
+    content: "I am a CSS tooltip!";
+    position: absolute;
+    top: 10%;
+    left: 600px;
+    border-radius: 20px;
+    background: #7953d2;
+    padding: 15px 15px;
+    opacity: 0;
+}
+.hoverhere:hover::after{
+    opacity: 1;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+margin: auto;
+margin-top: 20px;
+    margin-top: 30px;
+    width: 400px;
+}
+form input{
+    height: 50px;
+    border:2px solid grey;
+    border-radius: 5px;
+    padding: 0px 20px;
+}
+form input:focus{
+    outline: none;
+    border: 2px solid #6941c6;
+}
+footer{
+    padding: 30px 30px;
+    text-align: center;
+    background: #17152c;
+    color: white;
+}
+footer p::before{
+    content: "♥";
+    color: #7953d2;
+}
+.fixedButton{
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: #17152c;
+    color: grey;
+}
+.fixedButton p span{
+color: white;
+}
+.fixedButton p::before{
+     content: "♥ ";
+    color: gray; 
+}
