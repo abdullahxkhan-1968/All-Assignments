@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+nav{
+    background-color: rgb(249, 248, 248);
+    display: flex;
+    justify-content: space-between;
+    padding:30px;
+    align-items: center;
+}
+.logo img{
+    width: 100px;
+}
+.navlinks{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    margin-left: 150px;
+}
+.navlinks a{
+    color: grey;
+    text-decoration: none;
+    font-size: 20px;
+}
+nav .buttons{
+    display: flex;
+    gap: 10px;
+    padding: 5px;
+}
+nav .buttons .btn{
+    background-color:gainsboro;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+
+
+nav .buttons .btn1:hover{
+    background-color:gainsboro;
+    border-radius: 20px;
+    padding: 5px;
+}
+.search{
+    background-color:rgb(249, 248, 248);
+    padding: 20px;
+    border-bottom: 2px solid gainsboro;
+}
+.btns{
+    background-color: white;
+    display: flex;
+   margin: auto;
+   padding: 10px;
+   border: 2px solid gainsboro;
+   border-radius: 30px;
+    align-items: center;
+    width: 600px;
+    gap: 120px;
+}
+.btns .btn p{
+    font-size: 12px;
+}
+.btns .btn p:first-child{
+font-weight: bold;
+}
+.searchicon{
+    background-color: red;
+    padding: 10px;
+    border-radius: 20px;
+}
+.main{
+
+    padding:30px;
+}
+.main h1{
+    margin: 30px;
+}
+.main .cards{
+
+    display: flex;
+    justify-content: space-between;
+}
+.main .cards .card img{
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+}
+.main .cards .card p{
+    font-size: 13px;
+}
+.main .cards p:nth-child(2){
+    font-weight:600;
+}
+footer{
+        background-color: rgb(249, 248, 248);
+        padding: 30px;
+}
+ footer h1{
+    padding: 30px;
+}
+.footerlinks a{
+  text-decoration: none;
+padding: 30px;
+  color: black;
+}
+footer hr{
+    margin: 10px;
+}
+footer .contents{
+ display: grid;
+ grid-template-columns: repeat(4,1fr);
+ column-gap: 30px;
+ row-gap: 50px;
+}
+footer .contents .content p:nth-child(2){
+color: gray;
+}
+footer .links{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 50px;
+    line-height: 30px;
+}
+.copy{
+    background-color: rgb(249, 248, 248);
+        padding: 30px;
+        display: flex;
+        justify-content: space-between;
+}
